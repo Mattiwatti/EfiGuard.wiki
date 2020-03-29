@@ -22,9 +22,9 @@ Note that this article will presume Windows 7 to already be installed, which is 
 1. Rename `%systemroot%\system32\drivers\vgapnp.sys` and `%systemroot%\system32\drivers\vga.sys` to `*.bak.sys`.
 2. Disable the `vga.sys` and `vgapnp.sys` services.
 
-    `reg.exe add HKLM\SYSTEM\CurrentControlSet\Services\VgaSave" /f /t REG_DWORD /v "Start" /d 4`
+    `reg.exe add "HKLM\SYSTEM\CurrentControlSet\Services\VgaSave" /f /t REG_DWORD /v "Start" /d 4`
 
-    `reg.exe add HKLM\SYSTEM\CurrentControlSet\Services\Vga" /f /t REG_DWORD /v "Start" /d 4`
+    `reg.exe add "HKLM\SYSTEM\CurrentControlSet\Services\Vga" /f /t REG_DWORD /v "Start" /d 4`
 
 3. Disable VGA output from winload.efi. The last two commands are optional but highly recommended.
 
