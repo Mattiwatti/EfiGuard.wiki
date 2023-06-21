@@ -45,7 +45,7 @@ Note that this article will presume Windows 7 to already be installed, which is 
 # Enabling Secure Boot
 **WARNING:** This will make it impossible to boot Windows 7 without EfiGuard.
 
-There are many guides on how to replace your Secure Boot `PK`, `KEK` and `db` contents, but by far the least insane of these is [Sakaki's EFI Install Guide](https://web.archive.org/web/20200130161624/https://wiki.gentoo.org/wiki/Sakaki's_EFI_Install_Guide/Configuring_Secure_Boot). Yes, the *least* insane. Yes, it's on Linux.
+There are many guides on how to replace your Secure Boot `PK`, `KEK` and `db` contents, but by far the least insane of these is [Sakaki's EFI Install Guide](https://wiki.gentoo.org/wiki/User:Sakaki/Sakaki's_EFI_Install_Guide/Configuring_Secure_Boot). Yes, the *least* insane. Yes, it's on Linux.
 
 Follow all of the steps up to signing your own kernel (you will be signing EfiGuard instead). After you have created `PK.crt`, `KEK.crt` and `db.crt`, take a break to run `openssl pkcs12 -export -out db.p12 -inkey db.key -name "My Certificate Name" -in db.crt` to obtain a `.p12` private key that can be imported on Windows for later use with `signtool.exe`.
 
